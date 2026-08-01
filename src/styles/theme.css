@@ -1,0 +1,16 @@
+:root {
+  --red: #e70009;
+  --red-dark: #9f3138;
+  --rose: #9f5a5c;
+  --paper: #fffdf9;
+  --panel: #f8f8fb;
+  --line: #d7d8df;
+  --ink: #24242a;
+  --muted: #676773;
+  --thread-bg: #eef2ff;
+  --thread-line: #d6daf0;
+  --thread-green: #117743;
+  --thread-quote: #789922;
+  --shadow: 0 24px 65px rgb(59 18 23 / 24%);
+  --radius: 18px;
+}

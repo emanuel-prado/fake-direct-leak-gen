@@ -1,21 +1,26 @@
 {
-  "name": "with-styled-components",
-  "version": "1.0.0",
+  "name": "fake-direct-leak-gen",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit --pretty false",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
-    "framer-motion": "^3.2.2-rc.1",
-    "next": "latest",
-    "react": "^16.8.0",
-    "react-dom": "^16.8.0",
-    "react-is": "^16.8.0",
-    "styled-components": "^5.0.0"
+    "@mlc-ai/web-llm": "^0.2.79",
+    "solid-js": "^1.9.9"
   },
   "devDependencies": {
-    "babel-plugin-styled-components": "^1.8.0"
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vite-plugin-solid": "^2.11.8",
+    "vitest": "^3.2.4"
   },
   "license": "MIT"
 }
